@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+    /* MongoDB Premium Palette Configuration */
+    --color-brand-bg: #F9FBF9;       /* Premium off-white with micro-green tint */
+    --color-brand-card: #FFFFFF;     /* Pure premium white */
+    --color-brand-dark: #001E2B;     /* MongoDB Deep Slate */
+    --color-brand-primary: #00684A;  /* MongoDB Deep Forest Green */
+    --color-brand-accent: #00ED64;   /* MongoDB Radiant Spring Green */
+    --color-brand-muted: #4C626D;    /* Cool gray slate for descriptions */
+    --color-brand-border: #E3E9E5;   /* Crisp clean structural line */
+
+    /* Typography Definitions */
+    --font-sans: 'Inter', sans-serif;
+    --font-heading: 'Poppins', sans-serif;
+
+    /* Classy Shadow Elevations */
+    --shadow-premium: 0 4px 20px -2px rgba(0, 26, 11, 0.03), 0 2px 8px -1px rgba(0, 26, 11, 0.02);
+    --shadow-floating: 0 10px 30px -5px rgba(0, 30, 43, 0.05), 0 4px 12px -2px rgba(0, 30, 43, 0.03);
+}
+
+/* Global Application Enhancements */
+body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
